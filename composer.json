@@ -1,0 +1,16 @@
+{
+    "name": "hp250g7/lab-composer",
+    "autoload": {
+        "psr-4": {
+            "Hp250g7\\LabComposer\\": "src/"
+        }
+    },
+    "require": {
+        "nesbot/carbon": "^2.0" 
+    "authors": [
+        {
+            "name": "vikbogomazyuk",
+            "email": "vikbogomazyuk@gmail.com"
+        }
+    ]
+}
